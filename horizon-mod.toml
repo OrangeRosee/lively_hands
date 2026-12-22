@@ -1,0 +1,15 @@
+id = "lively_hands"
+name = "Lively Hands"
+version = "0.3.1"
+description = "First-person arms that hold your items and move with you: blow combos, two-handed bows, throws, eating, climbing, swinging lanterns and more."
+authors = ["OrangeRosee"]
+license = "MIT"
+api = "0.2"
+# Only this window's picture changes; a server needs nothing.
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

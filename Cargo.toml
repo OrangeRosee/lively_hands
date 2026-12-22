@@ -1,0 +1,9 @@
+[package]
+name = "mod-lively-hands"
+# The mod's version is horizon-mod.toml's; this one is kept the same.
+version = "0.3.1"
+edition = "2024"
+
+[dependencies]
+# The pinned SDK's API crate, in .horizon/sdk/. No other dependency.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
